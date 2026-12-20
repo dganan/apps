@@ -65,6 +65,21 @@ section[id] { scroll-margin-block-start: 22px; }
 .tabs a[aria-current] { border-color: var(--teal); color: var(--teal); }
 
 /* App previews use screenshots from the two apps. */
+.highlight {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  padding: 8px 13px 8px 8px;
+  color: #00564a;
+  background: #d3f3e7;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-weight: 650;
+}
+.highlight strong { font-weight: 800; }
+.highlight:hover { background: #bee9db; text-decoration: none; }
+a.phone.front { width: 33%; top: 10%; }
 .hero {
   display: grid;
   grid-template-columns: 49% 51%;
@@ -210,8 +225,8 @@ details p { padding-bottom: 10px; }
   .stores a { padding-inline: 14px; }
 }
 @media (min-width: 741px) and (max-width: 1049px) {
-  .print { grid-column: 1 / -1; }
-  .print p { max-width: 68ch; }
+  .measure { grid-column: 1 / -1; }
+  .measure p { max-width: 68ch; }
 }
 @media (max-width: 900px) {
   .intro { padding: 36px 0 36px 30px; }

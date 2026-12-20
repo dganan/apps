@@ -4,63 +4,126 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Prepara fotos a tamaño real en la misma hoja, ajusta los recortes y guarda un PDF para imprimir. PrintPrecisely está en pruebas.">
-  <title data-en="PrintPrecisely · Print photos to size | AppsDelta">PrintPrecisely · Fotos a medida | AppsDelta</title>
+  <meta name="description" content="Imprime fotos a medida desde iPhone, iPad o Android. Combina tamaños en una hoja, ajusta el recorte y guarda un PDF a escala.">
+  <title>PrintPrecisely · Imprime fotos a medida | AppsDelta</title>
   <link rel="canonical" href="https://dganan.github.io/apps/printprecisely/">
-  <link rel="icon" href="../assets/delta.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="es" href="?lang=es">
+  <link rel="alternate" hreflang="en" href="?lang=en">
+  <link rel="alternate" hreflang="fr" href="?lang=fr">
+  <link rel="alternate" hreflang="de" href="?lang=de">
+  <link rel="alternate" hreflang="it" href="?lang=it">
+  <link rel="icon" href="brand.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/site.js" defer></script>
+  <link rel="stylesheet" href="product.css">
+  <script defer src="translations.js"></script>
+  <script defer src="product.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
-  <header class="top">
-    <div class="wrap bar">
-      <a class="brand" translate="no" href="../"><img src="../assets/delta.svg" width="38" height="38" alt="">AppsDelta</a>
-      <nav class="main-nav" aria-label="AppsDelta">
-        <a href="../#apps"><span lang="es">Aplicaciones</span><span lang="en">Apps</span></a>
-        <a href="../#support"><span lang="es">Soporte</span><span lang="en">Support</span></a>
-      </nav>
-      <div class="languages" translate="no"><a href="?lang=es" hreflang="es" aria-label="Español">ES</a><a href="?lang=en" hreflang="en" aria-label="English">EN</a></div>
+  <a class="skip" href="#main" data-copy="skip">Saltar al contenido</a>
+  <header class="wrap bar">
+    <a class="brand" translate="no" href="../"><img src="../assets/delta.svg" width="38" height="38" alt="">AppsDelta</a>
+    <nav class="main-nav" aria-label="PrintPrecisely">
+      <a href="#how" data-copy="how">Cómo funciona</a>
+      <a href="support-es.html" data-copy="support" data-page="support">Ayuda</a>
+      <a href="privacy-es.html" data-copy="privacy" data-page="privacy">Privacidad</a>
+    </nav>
+    <div class="languages" translate="no">
+      <a href="?lang=es" hreflang="es" aria-label="Español">ES</a>
+      <a href="?lang=en" hreflang="en" aria-label="English">EN</a>
+      <a href="?lang=fr" hreflang="fr" aria-label="Français">FR</a>
+      <a href="?lang=de" hreflang="de" aria-label="Deutsch">DE</a>
+      <a href="?lang=it" hreflang="it" aria-label="Italiano">IT</a>
     </div>
   </header>
   <main id="main">
-    <nav class="tabs" aria-label="PrintPrecisely"><a href="./" aria-current="page">PrintPrecisely</a><a href="support-es.html" data-en="support-en.html"><span lang="es">Ayuda</span><span lang="en">Support</span></a><a href="privacy-es.html" data-en="privacy-en.html"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a></nav>
     <section class="wrap hero product print-hero">
       <div class="intro">
-        <div class="product-tag"><img src="brand.svg" width="40" height="40" alt="">PrintPrecisely <span class="pill"><span lang="es">En pruebas</span><span lang="en">In testing</span></span></div>
-        <h1><span lang="es">Tus fotos,<br><em>a medida.</em></span><span lang="en">Your photos,<br><em>to size.</em></span></h1>
-        <p><span lang="es">Una foto para el marco y dos copias pequeñas en la misma hoja. Elige el tamaño, ajusta el encuadre y guarda el PDF para imprimir.</span><span lang="en">Fit a framed photo and two smaller copies on the same sheet. Set the size, adjust the crop and save a print-ready PDF.</span></p>
-        <a class="button" href="#how"><span lang="es">Cómo funciona</span><span lang="en">How it works</span><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="../assets/symbols.svg#down"></use></svg></a>
+        <div class="product-tag">
+          <img src="brand.svg" width="40" height="40" alt="">
+          <span translate="no">PrintPrecisely</span>
+          <span class="pill" data-copy="upcoming">Próximamente</span>
+        </div>
+        <h1><span data-copy="headline">Tus fotos,</span> <em data-copy="accent">a medida.</em></h1>
+        <p data-copy="intro">Combina una foto para el marco y dos para la cartera en la misma hoja. Elige las medidas, ajusta el encuadre e imprime desde el móvil.</p>
+        <!-- Remove hidden from each link only after that store listing is public. -->
+        <div class="stores">
+          <a hidden href="https://apps.apple.com/app/id6849858583"><svg width="20" height="20" aria-hidden="true"><use href="../assets/symbols.svg#apple"></use></svg>App Store</a>
+          <a hidden href="https://play.google.com/store/apps/details?id=com.appsdelta.printprecisely"><svg width="18" height="18" aria-hidden="true"><use href="../assets/symbols.svg#play"></use></svg>Google Play</a>
+        </div>
+        <div class="actions">
+          <a class="button" href="#how"><span data-copy="how">Cómo funciona</span><svg width="19" height="19" aria-hidden="true"><use href="../assets/symbols.svg#down"></use></svg></a>
+          <a class="sample" href="example-a4.pdf" type="application/pdf"><svg width="20" height="20" aria-hidden="true"><use href="../assets/symbols.svg#file"></use></svg><span data-copy="example">Ver PDF de ejemplo</span></a>
+        </div>
+        <small class="devices" translate="no">iPhone · iPad · Android</small>
       </div>
-      <img class="print-sample" width="610" height="520" src="sheet.svg" alt="Ejemplo de hoja con tres recortes y marcas de corte" data-alt="Example sheet with three cropped prints and trim marks">
+      <div class="print-preview">
+        <img class="sheet" width="880" height="1243" src="screens/example-a4.webp" alt="Hoja A4 con tres fotos, marcas de corte y regla de 5 cm" data-copy="sheet" fetchpriority="high">
+        <div class="phone">
+          <img width="590" height="1279" src="screens/es-iphone.webp" data-screen="iphone" data-copy="iphone" alt="Vista previa en iPhone de la cala, los limones y el puerto" fetchpriority="high">
+        </div>
+      </div>
     </section>
-    <section id="how" class="wrap how">
-      <h2><span lang="es">Del móvil al papel</span><span lang="en">From phone to paper</span></h2>
-      <ol class="steps">
-        <li><svg width="27" height="27" aria-hidden="true" focusable="false"><use href="../assets/symbols.svg#camera"></use></svg><h3><span lang="es">Elige las fotos</span><span lang="en">Choose your photos</span></h3><p><span lang="es">Selecciona hasta 12 fotos. Desplaza, gira o amplía la imagen para ajustar lo que quedará dentro de cada recorte.</span><span lang="en">Select up to 12 photos. Move, rotate or zoom the image to adjust what stays inside each crop.</span></p></li>
-        <li><svg width="27" height="27" aria-hidden="true" focusable="false"><use href="../assets/symbols.svg#ruler"></use></svg><h3><span lang="es">Define las medidas</span><span lang="en">Set the size</span></h3><p><span lang="es">Escribe el ancho y el alto en milímetros, centímetros o pulgadas. Combina tamaños y añade copias o marcas de corte.</span><span lang="en">Enter width and height in millimetres, centimetres or inches. Mix sizes, make extra copies or add trim marks.</span></p></li>
-        <li><svg width="27" height="27" aria-hidden="true" focusable="false"><use href="../assets/symbols.svg#file"></use></svg><h3><span lang="es">Comprueba la escala</span><span lang="en">Check the scale</span></h3><p><span lang="es">Activa la regla de 5 cm, imprime al 100 % sin ajustar a la página y mide la regla en el papel antes de imprimir más copias.</span><span lang="en">Add the 5 cm ruler, print at 100% without fitting to the page and measure the printed ruler before making more copies.</span></p></li>
-      </ol>
-      <aside class="notice"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="../assets/symbols.svg#info"></use></svg><p><span lang="es">Las plantillas fijan las dimensiones del recorte. Si necesitas una foto para un documento, comprueba los requisitos de fondo, posición y encuadre del organismo que lo expide.</span><span lang="en">Presets set the crop size. For an ID photo, check the issuing authority’s rules for background, head position and framing.</span></p></aside>
+    <ul class="wrap benefits">
+      <li>
+        <svg width="28" height="28" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 10h18M7 15h3"/></svg>
+        <div><strong data-copy="price">Pago único de 0,99 € en España</strong><p data-copy="localPrice">Consulta el precio local en tu tienda.</p></div>
+      </li>
+      <li>
+        <svg width="28" height="28" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 11v9H4V4h10M9 10l3 3L21 4"/></svg>
+        <div><strong data-copy="clean">Sin anuncios ni suscripciones</strong><p data-copy="account">Sin registro ni compras dentro de la app.</p></div>
+      </li>
+      <li>
+        <svg width="28" height="28" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3M12 14v3"/></svg>
+        <div><strong data-copy="private">Tus fotos, en tu dispositivo</strong><p data-copy="offline">Puedes preparar el PDF sin conexión.</p></div>
+      </li>
+    </ul>
+
+    <section class="wrap tour" id="how" aria-labelledby="tour-title">
+      <div class="tour-content">
+        <h2 id="tour-title" data-copy="tour">Del móvil al papel</h2>
+        <div class="choices" role="group" aria-labelledby="tour-title">
+          <button type="button" aria-pressed="true" data-step="layout" aria-controls="preview">
+            <span class="number">1</span>
+            <span><strong data-copy="layout">Elige las fotos</strong><span data-copy="layoutText">Selecciona hasta 12 fotos. Combina distintos tamaños y distribuye hasta 48 copias en una o varias hojas.</span></span>
+          </button>
+          <button type="button" aria-pressed="false" data-step="crop" aria-controls="preview">
+            <span class="number">2</span>
+            <span><strong data-copy="crop">Ajusta el encuadre</strong><span data-copy="cropText">Escribe el ancho y el alto en mm, cm o pulgadas. Arrastra, gira o amplía la foto para definir el recorte.</span></span>
+          </button>
+          <button type="button" aria-pressed="false" data-step="paper" aria-controls="preview">
+            <span class="number">3</span>
+            <span><strong data-copy="paper">Prepara el papel</strong><span data-copy="paperText">Elige A4, A3, Carta o papel fotográfico. Ajusta los márgenes y añade marcas de corte y una regla de 5 cm.</span></span>
+          </button>
+          <button type="button" aria-pressed="false" data-step="pdf" aria-controls="preview">
+            <span class="number">4</span>
+            <span><strong data-copy="pdf">Guarda o imprime</strong><span data-copy="pdfText">Guarda el PDF o imprime al 100 % sin ajustar a la página. Mide la regla en el papel antes de hacer más copias.</span></span>
+          </button>
+        </div>
+      </div>
+      <figure id="preview" aria-live="polite">
+        <figcaption></figcaption>
+        <div class="phone">
+          <img src="screens/es-layout.webp" width="648" height="1296" alt="Selección de tres fotos con las medidas de cada una" data-copy="layoutAlt" data-screen="layout" loading="lazy">
+        </div>
+      </figure>
     </section>
-    <section class="wrap help">
+
+    <section class="wrap help" id="support">
       <div>
-        <h2><span lang="es">Versión en pruebas</span><span lang="en">Currently in testing</span></h2>
-        <p><span lang="es">PrintPrecisely aún no está disponible en las tiendas. La guía y la política de privacidad están en español, inglés, francés, alemán e italiano.</span><span lang="en">PrintPrecisely is not yet available in stores. Support and privacy pages are available in English, Spanish, French, German and Italian.</span></p>
+        <h2 data-copy="questions">¿Necesitas ayuda?</h2>
+        <p data-copy="advice">Las plantillas fijan las dimensiones del recorte. Para una foto de documento, comprueba los requisitos de fondo, posición y encuadre del organismo que lo expide.</p>
       </div>
       <div class="help-links">
-        <a href="support-es.html" data-en="support-en.html"><span lang="es">Guía de impresión</span><span lang="en">Printing guide</span><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="../assets/symbols.svg#arrow"></use></svg></a>
-        <a href="privacy-es.html" data-en="privacy-en.html"><span lang="es">Privacidad y datos</span><span lang="en">Privacy and data</span><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="../assets/symbols.svg#arrow"></use></svg></a>
+        <a href="support-es.html" data-page="support"><span data-copy="guide">Guía de impresión</span><svg width="18" height="18" aria-hidden="true"><use href="../assets/symbols.svg#arrow"></use></svg></a>
+        <a href="privacy-es.html" data-page="privacy"><span data-copy="privacy">Privacidad</span><svg width="18" height="18" aria-hidden="true"><use href="../assets/symbols.svg#arrow"></use></svg></a>
       </div>
     </section>
   </main>
-  <footer>
-    <div class="wrap foot">
-      <a class="brand" translate="no" href="../"><img src="../assets/delta.svg" width="38" height="38" alt="">AppsDelta</a>
-      <span>© David Gañán Jiménez</span>
-      <a class="mail" href="mailto:davidgj@appsdelta.com?subject=AppsDelta"><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="../assets/symbols.svg#mail"></use></svg>davidgj@appsdelta.com</a>
-    </div>
+  <footer class="wrap foot">
+    <a class="brand" translate="no" href="../"><img src="../assets/delta.svg" width="38" height="38" alt="">AppsDelta</a>
+    <span>© David Gañán Jiménez</span>
+    <a class="mail" href="mailto:davidgj@appsdelta.com?subject=PrintPrecisely"><svg width="18" height="18" aria-hidden="true"><use href="../assets/symbols.svg#mail"></use></svg>davidgj@appsdelta.com</a>
   </footer>
 </body>
 </html>
