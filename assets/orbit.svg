@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 550" fill="none">
+  <defs>
+    <linearGradient id="sky" x2=".95" y2="1">
+      <stop stop-color="#8AE2D3"/>
+      <stop offset="1" stop-color="#8ACCEB"/>
+    </linearGradient>
+    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#148B9E"/>
+    </pattern>
+  </defs>
+  <ellipse cx="314" cy="282" rx="283" ry="200" fill="url(#sky)" transform="rotate(-23 314 282)" opacity=".6"/>
+  <ellipse cx="312" cy="284" rx="327" ry="173" stroke="#fff" stroke-width="2" transform="rotate(-28 312 284)"/>
+  <path d="M66 297h100v76H66zM461 118h90v65h-90z" fill="url(#dots)" opacity=".56"/>
+  <path d="M53 109q1 23 22 24-21 1-22 24-2-23-23-24 21-1 23-24Z" fill="#079794"/>
+  <path d="M76 90q0 11 11 12-11 0-11 12-1-12-11-12 10-1 11-12Z" fill="#169AA3"/>
+  <path d="M546 388q2 28 26 29-24 2-26 29-1-27-25-29 24-1 25-29Z" fill="#FFAD41"/>
+</svg>

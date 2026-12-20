@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f2f7f5;color:#142e2a;font:17px/1.6 system-ui,sans-serif}
+main{width:min(910px,94%);margin:auto}
+header,footer,.word,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{padding:24px 12px;justify-content:space-between}
+a{color:#006759;text-underline-offset:4px}
+.word{font-weight:770;letter-spacing:-.04em;font-size:23px;text-decoration:none;color:#142e2a}
+nav,footer{font-size:14px}
+nav a[aria-current]{font-weight:700;color:#172e2b;text-decoration:none}
+article{border:1px solid #dfe9e5;background:white;padding:clamp(20px,7vw,72px);border-radius:24px}
+h1,h2{line-height:1.13;letter-spacing:-.04em;margin:0;text-wrap:balance;overflow-wrap:anywhere}
+h1{font-size:clamp(34px,6vw,48px)}
+html[lang=de] h1{font-size:clamp(24px,7.3vw,46px);hyphens:auto}
+h2{font-size:23px;margin-top:32px}
+p{margin:12px 0;color:#3d5752}
+.cap{margin:0 0 15px;color:#006759;letter-spacing:.08em;text-transform:uppercase;font-size:13px;font-weight:720}
+aside{display:grid;gap:4px;background:#e6f4f0;border-radius:16px;padding:21px;margin-top:32px;overflow-wrap:anywhere}
+footer{padding:24px 12px 44px}footer span{margin-right:auto}
