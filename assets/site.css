@@ -272,11 +272,18 @@ details p { padding-bottom: 10px; }
   .foot { flex-wrap: wrap; gap: 14px; margin-top: 36px; }
   .foot .mail { margin-inline: 0 auto; }
 }
+.resources { margin-bottom: clamp(42px, 5vw, 72px); }
+.resources div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,255px),1fr)); gap: 12px; margin-top: 21px; }
+.resources a { padding: 18px; border-radius: 16px; background: #e8f7f2; color: #00564a; font-weight: 750; }
+.resources a:nth-child(n+3) { color: #4331af; background: #efedff; }
 @media (max-width: 490px) {
   .bar { gap: 8px; }
   .main-nav { gap: 11px; font-size: 13px; }
   .main-nav a:first-child { display: none; }
   .tabs { gap: 22px; font-size: 14px; }
+}
+@media (max-width: 550px) {
+  .main-nav a[data-en="guides/"] { display: none; }
 }
 @media (max-width: 374px) {
   .card { padding: 18px; }

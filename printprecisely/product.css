@@ -121,6 +121,8 @@ a, button { touch-action: manipulation; -webkit-tap-highlight-color: #b0ecdb66; 
 }
 #preview img { border-radius: 12% / 6%; }
 .help-links { min-width: 28%; }
+html:not([lang=es]) .help-links a[lang=es],
+html:not([lang=en]) .help-links a[lang=en] { display: none; }
 @media (max-width: 1040px) {
   .print-preview { margin-right: 0; }
   .benefits li { padding-inline: 16px; gap: 10px; }
